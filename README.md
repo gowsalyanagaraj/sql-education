@@ -35,7 +35,7 @@ Covers advanced SQL and database features:
 * Views
 * Triggers
 
-### ⚡ `education/PerformanceOptimization`
+### `education/PerformanceOptimization`
 
 Focuses on improving SQL performance:
 
@@ -63,4 +63,4 @@ This repository is my hands-on SQL learning journey and serves as a reference fo
 
 ---
 
-**Author:** Gowsalya Nagaraj
+**References:** Data With Baraa.
