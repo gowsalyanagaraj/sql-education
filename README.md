@@ -1,20 +1,66 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# SQL Education
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+This repository contains my SQL learning and practice files, organized by difficulty and topic.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+## Branches
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+### `education/basics`
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+Covers the fundamentals of SQL:
+
+* DDL commands
+* DML commands
+* SELECT queries
+* Basic SQL practice
+
+### `education/intermediate`
+
+Covers commonly used SQL concepts:
+
+* Functions
+* Joins
+* CASE statements
+* Set operations
+* Window functions
+* Date and string operations
+
+### `education/advanced`
+
+Covers advanced SQL and database features:
+
+* CTEs and recursive CTEs
+* Subqueries
+* Stored procedures
+* Temporary tables
+* Views
+* Triggers
+
+### ⚡ `education/PerformanceOptimization`
+
+Focuses on improving SQL performance:
+
+* Execution plans
+* Indexes
+* Query planning
+* Partitioning
+* Rowstore and Columnstore
+
+## Learning Path
+
+```text
+Basics
+  ↓
+Intermediate
+  ↓
+Advanced
+  ↓
+Performance Optimization
+```
+
+## Purpose
+
+This repository is my hands-on SQL learning journey and serves as a reference for practicing SQL concepts and improving my database skills.
+
+---
+
+**Author:** Gowsalya Nagaraj
